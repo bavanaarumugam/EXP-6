@@ -58,19 +58,20 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
+<img width="948" height="700" alt="image" src="https://github.com/user-attachments/assets/c465a832-63cd-4228-b2a9-5014387ae444" />
 
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="948" height="697" alt="image" src="https://github.com/user-attachments/assets/aadbbd72-b308-4e46-a3cf-c8c8a1fb3059" />
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = V      Frequency f = ______ Hz      Null voltage = ______ V**
 
 ### A. Positive displacement of core
 
