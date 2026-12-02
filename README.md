@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |BAVANA A | **Reg. No.:** |26018921 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |02-12-2026 | **Batch / Section:** |26ODJ150 |
 
 ---
 
@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="1210" height="711" alt="image" src="https://github.com/user-attachments/assets/bdef6249-c57e-4d1b-8086-ff11c6168ef4" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,7 +58,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
