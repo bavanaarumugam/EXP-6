@@ -2,7 +2,7 @@
 
 | **Name:** |BAVANA A | **Reg. No.:** |26018921 |
 |---|---|---|---|
-| **Date:** |02-12-2026 | **Batch / Section:** |26ODJ150 |
+| **Date:** |04-12-2026 | **Batch / Section:** |26ODJ150 |
 
 ---
 
